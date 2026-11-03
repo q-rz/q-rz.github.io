@@ -268,6 +268,12 @@ author={He, Xinyu and Kang, Jian and Qiu, Ruizhong and Wang, Fei and Sepulveda, 
 booktitle={Proceedings of the 33rd ACM International Conference on Information and Knowledge Management},
 year={2024},
 }
+@inproceedings{yan2027thegcn,
+title={{THeGCN:} Temporal heterophilic graph convolutional network},
+author={Yan, Yuchen and Chen, Yuzhong and Qiu, Ruizhong and Xu, Zhe and Li, Xiaoting and Zeng, Zhichen and Liu, Lihui and Liu, Zhining and Tong, Hanghang},
+booktitle={Findings of the Twentieth ACM International Conference on Web Search and Data Mining},
+year={2027},
+}
 @inproceedings{chan2024group,
 title={Group fairness via group consensus},
 author={Chan, Eunice and Liu, Zhining and Qiu, Ruizhong and Zhang, Yuheng and Maciejewski, Ross and Tong, Hanghang},

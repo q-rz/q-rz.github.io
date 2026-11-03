@@ -43,6 +43,7 @@
 \Pub{Structuring and tokenizing distributed user interest context for generative recommendation}{\BF{Ruizhong Qiu}, Yinglong Xia, Dongqi Fu, Hanqing Zeng, Ren Chen, Xiangjun Fan, Hong Li, Hong Yan, Hanghang Tong}{RecSys}{2026}
 \Pub{CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation}{Tianxin Wei*, Xuying Ning*, Xuxing Chen*, \BF{Ruizhong Qiu}, Yupeng Hou, Yan Xie, Shuang Yang, Zhigang Hua, Jingrui He}{RecSys}{2026}
 \Pub{On the sensitivity of individual fairness: Measures and robust algorithms}{Xinyu He, Jian Kang, \BF{Ruizhong Qiu}, Fei Wang, Jose Sepulveda, Hanghang Tong}{CIKM}{2024}
+\Pub{THeGCN: Temporal heterophilic graph convolutional network}{Yuchen Yan, Yuzhong Chen, \BF{Ruizhong Qiu}, Zhe Xu, Xiaoting Li, Zhichen Zeng, Lihui Liu, Zhining Liu, Hanghang Tong}{WSDM}{2027}
 \Pub{Group fairness via group consensus}{Eunice Chan*, Zhining Liu*, \BF{Ruizhong Qiu}, Yuheng Zhang, Ross Maciejewski, Hanghang Tong}{FAccT}{2024}
 \Pub{Pave your own path: Graph gradual domain adaptation on fused Gromov–Wasserstein geodesics}{Zhichen Zeng, \BF{Ruizhong Qiu}, Wenxuan Bao, Tianxin Wei, Xiao Lin, Yuchen Yan, Tarek F. Abdelzaher, Jiawei Han, Hanghang Tong}{TMLR}{2026}
 \Pub{DiffKGW: Stealthy and robust diffusion model watermarking}{Tianxin Wei, \BF{Ruizhong Qiu}, Yifan Chen, Yunzhe Qi, Jiacheng Lin, Wenxuan Bao, Wenju Xu, Sreyashi Nag, Ruirui Li, Hanqing Lu, Zhengyang Wang, Chen Luo, Hui Liu, Suhang Wang, Jingrui He, Qi He, Xianfeng Tang}{TMLR}{2026}
