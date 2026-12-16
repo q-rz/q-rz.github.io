@@ -184,11 +184,11 @@ author={Qiu, Ruizhong and Jang, Jun-Gi and Lin, Xiao and Liu, Lihui and Tong, Ha
 booktitle={Proceedings of the VLDB Endowment 17}, number={13},
 year={2024},
 }
-@inproceedings{jang2027scout,
+@inproceedings{jang2026scout,
 title={{SCOUT:} Coupling-free bounds for trillion-scale top-k retrieval in sparse tensor factorization},
 author={Jang, Jun-Gi and Yoo, Hyunsik and Qiu, Ruizhong and Xia, Yinglong and Tong, Hanghang},
-booktitle={ACM SIGMOD/PODS International Conference on Management of Data 2027},
-year={2027},
+booktitle={Proceedings of the ACM on Management of Data 4}, number={4},
+year={2026},
 }
 @inproceedings{zuo2026graph,
 title={Graph diffusion history reconstruction via feasibility-aware {Markov} chain {Monte} {Carlo} estimation},
