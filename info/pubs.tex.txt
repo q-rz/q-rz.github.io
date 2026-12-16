@@ -63,12 +63,12 @@
 \Pub{Rethinking fair anomaly detection via representation learning}{Lecheng Zheng, Ziwei Wu, Yuancheng Yu, \BF{Ruizhong Qiu}, John Birge, Jingrui He}{AI4GOOD@NeurIPS}{2026}
 \Pub{Efficient inference scaling for safety assurance}{\BF{Ruizhong Qiu}*, Gaotang Li*, Ting-Wei Li*, Tianxin Wei, Jingrui He, Hanghang Tong}{VLMRWD@NeurIPS}{2025}
 \Pub{FineAMP: Optimization-based automatic mixed precision quantization for efficient diffusion model inference}{Burak Bartan, \BF{Ruizhong Qiu}, Rafael Esteves, Yuwei Ren, Weiliang Will Zeng, An Chen}{OPT@NeurIPS}{2025}
-\Pub{FineAMP: Optimization-based automatic mixed precision quantization for efficient diffusion model inference}{Burak Bartan, \BF{Ruizhong Qiu}, Rafael Esteves, Yuwei Ren, Weiliang Will Zeng, An Chen}{COML@NeurIPS}{2025}
 \Pub{Haystack engineering: Context engineering meets the long-context challenge in large language models}{Mufei Li, Dongqi Fu, Limei Wang, Si Zhang, Hanqing Zeng, Kaan Sancak, \BF{Ruizhong Qiu}, Haoyu Peter Wang, Xiaoxin He, Xavier Bresson, Yinglong Xia, Chonglin Sun, Pan Li}{LLM-eval@NeurIPS}{2025}
 }
 \BF{Preprints:}
 \Pubs{
-\setcounter{enumi}{57}
+\setcounter{enumi}{56}
+\Pub{DIGEST: Discovery-guided LLM tuning for symbolic regression}{Kaifeng Jin, Ruizhong Qiu, Zihao Li, Xiao Lin, Dongqi Fu, Yinglong Xia, Hong Li, Hanghang Tong}{}{2026}
 \Pub{Hierarchical credit assignment for RLVR on fused Gromov–Wasserstein geometry}{Qi Yu, \BF{Ruizhong Qiu}, Zhichen Zeng, Xuying Ning, Yanjun Zhao, Dongqi Fu, Yinglong Xia, Hong Li, Hanghang Tong}{}{2026}
 \Pub{From inference to adaptation: A unified optimal transport view of vision language model}{Qi Yu, Zhichen Zeng, Katherine Tieu, Xiyuan Yang, \BF{Ruizhong Qiu}, Yuchen Yan, Lihui Liu, Yanjun Zhao, Lingjie Chen, Jingrui He, Hanghang Tong}{}{2026}
 \Pub{Code as agent harness}{Xuying Ning*, Katherine Tieu*, Dongqi Fu*, Tianxin Wei*, Zihao Li*, Yuanchen Bei*, Jiaru Zou, Mengting Ai, Zhining Liu, Ting-Wei Li, Lingjie Chen, Yanjun Zhao, Ke Yang, Bingxuan Li, Cheng Qian, Gaotang Li, Xiao Lin, Zhichen Zeng, \BF{Ruizhong Qiu}, Sirui Chen, Yifan Sun, Xiyuan Yang, Ruida Wang, Rui Pan, Chenyuan Yang, Dylan Zhang, Liri Fang, Zikun Cui, Yang Cao, Pan Chen, Dorothy Sun, Ren Chen, Mahesh Srinivasan, Nipun Mathur, Yinglong Xia, Hong Li, Hong Yan, Pan Lu, Lingming Zhang, Tong Zhang, Hanghang Tong, Jingrui He}{}{2026}

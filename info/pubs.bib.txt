@@ -340,6 +340,12 @@ author={Li, Mufei and Fu, Dongqi and Wang, Limei and Zhang, Si and Zeng, Hanqing
 journal={NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle: Benchmarks, Emergent Abilities, and Scaling},
 year={2025},
 }
+@article{jin2026digest,
+title={{DIGEST:} Discovery-guided {LLM} tuning for symbolic regression},
+author={Jin, Kaifeng and Qiu, Ruizhong and Li, Zihao and Lin, Xiao and Fu, Dongqi and Xia, Yinglong and Li, Hong and Tong, Hanghang},
+journal={arXiv preprint},
+year={2026},
+}
 @article{yu2026hierarchical,
 title={Hierarchical credit assignment for {RLVR} on fused {Gromov–Wasserstein} geometry},
 author={Yu, Qi and Qiu, Ruizhong and Zeng, Zhichen and Ning, Xuying and Zhao, Yanjun and Fu, Dongqi and Xia, Yinglong and Li, Hong and Tong, Hanghang},
