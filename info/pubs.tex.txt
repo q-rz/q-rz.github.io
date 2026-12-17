@@ -9,6 +9,7 @@
 \Pub{Gradient compressed sensing: A query-efficient gradient estimator for high-dimensional zeroth-order optimization}{\BF{Ruizhong Qiu}, Hanghang Tong}{ICML}{2024}
 \Pub{Graph mixup on approximate Gromov–Wasserstein geodesics}{Zhichen Zeng, \BF{Ruizhong Qiu}, Zhe Xu, Zhining Liu, Yuchen Yan, Tianxin Wei, Lei Ying, Jingrui He, Hanghang Tong}{ICML}{2024}
 \Pub{Class-imbalanced graph learning without class rebalancing}{Zhining Liu, \BF{Ruizhong Qiu}, Zhichen Zeng, Hyunsik Yoo, David Zhou, Zhe Xu, Yada Zhu, Kommy Weldemariam, Jingrui He, Hanghang Tong}{ICML}{2024}
+\Pub{Rethinking fair anomaly detection via representation learning}{Lecheng Zheng, Ziwei Wu, Yuancheng Yu, \BF{Ruizhong Qiu}, John Birge, Jingrui He}{ICLR}{2027}
 \Pub{Graph homophily booster: Reimagining the role of discrete features in heterophilic graph learning}{\BF{Ruizhong Qiu}*, Ting-Wei Li*, Gaotang Li, Hanghang Tong}{ICLR}{2026}
 \Pub{Influence-preserving proxies for gradient-based data selection in LLM finetuning}{Sirui Chen, Yunzhe Qi, Mengting Ai, Yifan Sun, \BF{Ruizhong Qiu}, Jiaru Zou, Jingrui He}{ICLR}{2026}
 \Pub{PlanetAlign: A comprehensive Python library for benchmarking network alignment}{Qi Yu, Zhichen Zeng, Yuchen Yan, Zhining Liu, Baoyu Jing, \BF{Ruizhong Qiu}, Ariful Azad, Hanghang Tong}{ICLR}{2026}
@@ -50,17 +51,16 @@
 }
 \BF{Journal Papers:}
 \Pubs{
-\setcounter{enumi}{47}
+\setcounter{enumi}{48}
 \Pub{Pave your own path: Graph gradual domain adaptation on fused Gromov–Wasserstein geodesics}{Zhichen Zeng, \BF{Ruizhong Qiu}, Wenxuan Bao, Tianxin Wei, Xiao Lin, Yuchen Yan, Tarek F. Abdelzaher, Jiawei Han, Hanghang Tong}{TMLR}{2026}
 \Pub{DiffKGW: Stealthy and robust diffusion model watermarking}{Tianxin Wei, \BF{Ruizhong Qiu}, Yifan Chen, Yunzhe Qi, Jiacheng Lin, Wenxuan Bao, Wenju Xu, Sreyashi Nag, Ruirui Li, Hanqing Lu, Zhengyang Wang, Chen Luo, Hui Liu, Suhang Wang, Jingrui He, Qi He, Xianfeng Tang}{TMLR}{2026}
 \Pub{Agentic reasoning for large language models: A survey}{Tianxin Wei, Ting-Wei Li, Zhining Liu, Xuying Ning, Ze Yang, Jiaru Zou, Zhichen Zeng, \BF{Ruizhong Qiu}, Xiao Lin, Dongqi Fu, Zihao Li, Mengting Ai, Duo Zhou, Wenxuan Bao, Yunzhe Li, Gaotang Li, Cheng Qian, Yu Wang, Xiangru Tang, Yin Xiao, Liri Fang, Hui Liu, Xianfeng Tang, Yuji Zhang, Chi Wang, Jiaxuan You, Heng Ji, Hanghang Tong, Jingrui He}{TMLR}{2026}
 }
 \BF{Workshop Papers:}
 \Pubs{
-\setcounter{enumi}{50}
+\setcounter{enumi}{51}
 \Pub{ProbePO: Sparse probes, redistributed credit for critic-free LLM reinforcement learning}{Diyi Hu, \BF{Ruizhong Qiu}, Lin Qiu, Hanghang Tong, Hanqing Zeng}{Pre-to-Post@NeurIPS}{2026}
 \Pub{TSAQA: Time series analysis question and answering benchmark}{Baoyu Jing, Sanhorn Chen, Lecheng Zheng, Boyu Liu, Zihao Li, Jiaru Zou, Tianxin Wei, Zhining Liu, Zhichen Zeng, \BF{Ruizhong Qiu}, Xiao Lin, Yuchen Yan, Qi Yu, Dongqi Fu, Jingrui He, Hanghang Tong}{GEM@ACL}{2026}
-\Pub{Rethinking fair anomaly detection via representation learning}{Lecheng Zheng, Ziwei Wu, Yuancheng Yu, \BF{Ruizhong Qiu}, John Birge, Jingrui He}{AI4GOOD@NeurIPS}{2026}
 \Pub{Efficient inference scaling for safety assurance}{\BF{Ruizhong Qiu}*, Gaotang Li*, Ting-Wei Li*, Tianxin Wei, Jingrui He, Hanghang Tong}{VLMRWD@NeurIPS}{2025}
 \Pub{FineAMP: Optimization-based automatic mixed precision quantization for efficient diffusion model inference}{Burak Bartan, \BF{Ruizhong Qiu}, Rafael Esteves, Yuwei Ren, Weiliang Will Zeng, An Chen}{OPT@NeurIPS}{2025}
 \Pub{Haystack engineering: Context engineering meets the long-context challenge in large language models}{Mufei Li, Dongqi Fu, Limei Wang, Si Zhang, Hanqing Zeng, Kaan Sancak, \BF{Ruizhong Qiu}, Haoyu Peter Wang, Xiaoxin He, Xavier Bresson, Yinglong Xia, Chonglin Sun, Pan Li}{LLM-eval@NeurIPS}{2025}

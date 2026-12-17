@@ -52,6 +52,12 @@ author={Liu, Zhining and Qiu, Ruizhong and Zeng, Zhichen and Yoo, Hyunsik and Zh
 booktitle={Proceedings of the 41st International Conference on Machine Learning},
 year={2024},
 }
+@inproceedings{zheng2027rethinking,
+title={Rethinking fair anomaly detection via representation learning},
+author={Zheng, Lecheng and Wu, Ziwei and Yu, Yuancheng and Qiu, Ruizhong and Birge, John and He, Jingrui},
+booktitle={The Fifteenth International Conference on Learning Representations},
+year={2027},
+}
 @inproceedings{qiu2026graph,
 title={Graph homophily booster: {Reimagining} the role of discrete features in heterophilic graph learning},
 author={Qiu, Ruizhong and Li, Ting-Wei and Li, Gaotang and Tong, Hanghang},
@@ -308,12 +314,6 @@ year={2026},
 title={{TSAQA:} Time series analysis question and answering benchmark},
 author={Jing, Baoyu and Chen, Sanhorn and Zheng, Lecheng and Liu, Boyu and Li, Zihao and Zou, Jiaru and Wei, Tianxin and Liu, Zhining and Zeng, Zhichen and Qiu, Ruizhong and Lin, Xiao and Yan, Yuchen and Yu, Qi and Fu, Dongqi and He, Jingrui and Tong, Hanghang},
 journal={The Fifth Generation, Evaluation, & Metrics Workshop},
-year={2026},
-}
-@article{zheng2026rethinking,
-title={Rethinking fair anomaly detection via representation learning},
-author={Zheng, Lecheng and Wu, Ziwei and Yu, Yuancheng and Qiu, Ruizhong and Birge, John and He, Jingrui},
-journal={NeurIPS 2026 Workshop on Trustworthy AI for Good},
 year={2026},
 }
 @article{qiu2025efficient,
