@@ -1,3 +1,17 @@
+:root {
+    --bs-link-color-rgb: 35, 78, 198;
+    --bs-link-hover-color-rgb: 38, 87, 216;
+}
+a:not([class]) {
+    text-decoration: none;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+    transition: color 0.15s ease-in-out;
+}
+a:not([class]):hover {
+    text-decoration: underline;
+    text-decoration-color: rgba(var(--bs-link-hover-color-rgb), 0.6);
+}
 body {
     font-family: "Roboto", Noto Sans, Open Sans, Helvetica Neue, Helvetica, Arial, PingFang SC, Heiti SC, STHeiti, Microsoft Yahei New, Microsoft Yahei, Source Han Sans SC, Noto Sans CJK SC, WenQuanYi Micro Hei, SimHei, Arial Unicode MS, sans-serif;
     font-weight: 300;
@@ -17,7 +31,4 @@ div {
 }
 :target {
     scroll-margin-top: 56px;
-}
-.pub-title {
-    text-decoration: underline;
 }
